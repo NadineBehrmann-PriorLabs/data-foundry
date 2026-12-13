@@ -236,6 +236,8 @@ IID over patients, stratified on the type: each patient is one row, and a lab ty
 
 20 repeat(s) x 3 fold(s) with seed 4267; train 134 rows, test 67 rows.
 
+A score counts only from a model fitted on each split's training rows: every row ships with its label, so a model fitted once on all rows has seen the test rows it is scored on.
+
 <details>
 <summary>Show all 60 splits</summary>
 
@@ -353,7 +355,7 @@ The `rs` probes of the methylation array measure the patient's germline genotype
 
 ## Bundle checks
 
-0 error(s), 0 warning(s), 0 info (28 checks run, plus the dataset's own checks).
+0 error(s), 0 warning(s), 0 info (29 checks run, plus the dataset's own checks).
 
 
 ## Data checks
